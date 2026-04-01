@@ -19,7 +19,7 @@ Based in Nigeria. Building for the world.
 |---------|------------|
 | [Solana Escrow](https://github.com/Kingfaitho/solana-escrow-program) | Trustless peer-to-peer token swap — no middleman |
 | [Solana Staking Protocol](https://github.com/Kingfaitho/solana-staking-protocol) | Token staking with time-based reward minting |
-| [Crowdfunding Dapp](https://github.com/Kingfaitho/solana-crowdfunding-dapp) | Full-stack dapp live on Solana devnet |
+| [Crowdfunding Dapp](https://github.com/Kingfaitho/solana-crowdfunding-dapp) | Full-stack dapp live on Solana devnet — [Live Demo](https://solana-crowdfunding-dapp-8vbydk2ij-kingfaithos-projects.vercel.app) |
 | [Safe Vault](https://github.com/Kingfaitho/safe-vault-fintech-engine) | Precision financial engine in Rust — built for fintechs and banks |
 
 ## What I am building toward
